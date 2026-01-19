@@ -11,11 +11,11 @@ const Tarifs = () => {
     {
       name: "Internet & Cyber Café",
       items: [
-        { service: "Internet 1 heure", price: "100 FCFA" },
-        { service: "Internet 3 heures", price: "250 FCFA" },
-        { service: "Internet journée", price: "500 FCFA" },
-        { service: "Forfait semaine", price: "3,000 FCFA" },
-        { service: "Forfait mois", price: "10,000 FCFA" },
+        { service: "Internet 1 heure", price: "300 FCFA" },
+        { service: "Internet 3 heures", price: "900 FCFA" },
+        { service: "Internet journée", price: "3000 FCFA" },
+        { service: "Forfait semaine", price: "10,000 FCFA" },
+        { service: "Forfait mois", price: "20,000 FCFA" },
         { service: "WiFi gratuit", price: "Gratuit pour clients" },
       ],
     },
@@ -23,60 +23,60 @@ const Tarifs = () => {
       name: "Impression & Photocopie",
       items: [
         { service: "Impression N&B A4", price: "25 FCFA" },
-        { service: "Impression N&B A3", price: "50 FCFA" },
-        { service: "Impression Couleur A4", price: "100 FCFA" },
-        { service: "Impression Couleur A3", price: "200 FCFA" },
-        { service: "Photo 10x15", price: "200 FCFA" },
-        { service: "Photo A4", price: "500 FCFA" },
-        { service: "Photocopie N&B A4", price: "25 FCFA" },
-        { service: "Photocopie Couleur", price: "75 FCFA" },
-        { service: "Recto-verso", price: "+10 FCFA" },
+        { service: "Impression N&B A3", price: "100 FCFA" },
+        { service: "Impression Couleur A4", price: "50 FCFA" },
+        { service: "Impression Couleur A3", price: "300 FCFA" },
+        
+        { service: "Photo A4", price: "800 FCFA" },
+        { service: "Photocopie N&B A4", price: "20 FCFA" },
+        { service: "Photocopie Couleur", price: "100 FCFA" },
+        { service: "Recto-verso", price: "25 FCFA" },
       ],
     },
     {
       name: "Reliure & Finitions",
       items: [
-        { service: "Reliure spirale", price: "500 FCFA" },
+        { service: "Reliure spirale", price: "300 FCFA" },
         { service: "Reliure thermique", price: "1,000 FCFA" },
         { service: "Plastification A4", price: "300 FCFA" },
-        { service: "Plastification carte", price: "200 FCFA" },
+        { service: "Plastification carte", price: "500 FCFA" },
         { service: "Laminage document", price: "500 FCFA" },
-        { service: "Perforation", price: "100 FCFA" },
+        { service: "Perforation", price: "300 FCFA" },
       ],
     },
     {
       name: "Bureautique & Saisie",
       items: [
-        { service: "Saisie page simple", price: "200 FCFA" },
-        { service: "Saisie page complexe", price: "500 FCFA" },
+        { service: "Saisie page simple", price: "300 FCFA" },
+        { service: "Saisie page complexe", price: "400 FCFA" },
         { service: "Saisie manuscrit", price: "300 FCFA/page" },
-        { service: "CV standard", price: "2,000 FCFA" },
-        { service: "CV premium design", price: "5,000 FCFA" },
-        { service: "Lettre motivation", price: "1,000 FCFA" },
-        { service: "Package CV + Lettre", price: "6,000 FCFA" },
+        { service: "CV standard", price: "1,000 FCFA" },
+        { service: "CV premium design", price: "2,000 FCFA" },
+        { service: "Lettre motivation", price: "400 FCFA" },
+        { service: "Package CV + Lettre", price: "2,000 FCFA" },
         { service: "Mise en page Word", price: "1,000 FCFA" },
         { service: "Rapport/Mémoire", price: "5,000 FCFA" },
-        { service: "PowerPoint (10 slides)", price: "3,000 FCFA" },
-        { service: "Traduction FR↔EN", price: "500 FCFA/page" },
+        { service: "PowerPoint (10 slides)", price: "1,000 FCFA" },
+        { service: "Traduction FR↔EN", price: "1000 FCFA" },
       ],
     },
     {
       name: "Infographie - Identité Visuelle",
       items: [
-        { service: "Logo simple", price: "10,000 FCFA" },
-        { service: "Logo professionnel", price: "25,000 FCFA" },
-        { service: "Logo premium", price: "50,000 FCFA" },
+        { service: "Logo simple", price: "3,000 FCFA" },
+        { service: "Logo professionnel", price: "4,000 FCFA" },
+        { service: "Logo premium", price: "5,000 FCFA" },
         { service: "Charte graphique", price: "75,000 FCFA" },
       ],
     },
     {
       name: "Supports Imprimés",
       items: [
-        { service: "Carte visite (500 ex)", price: "15,000 FCFA" },
-        { service: "Flyer A5 (100 ex)", price: "5,000 FCFA" },
-        { service: "Flyer A4 (100 ex)", price: "8,000 FCFA" },
+        { service: "Carte visite (50 ex)", price: "8,000 FCFA" },
+        { service: "Flyer A5 (50 ex)", price: "10,000 FCFA" },
+        { service: "Flyer A4 (50 ex)", price: "15,000 FCFA" },
         { service: "Brochure 3 volets", price: "10,000 FCFA" },
-        { service: "Affiche A3", price: "7,000 FCFA" },
+        { service: "Affiche A3", price: "18,000 FCFA" },
         { service: "Banderole (par m²)", price: "15,000 FCFA" },
       ],
     },
@@ -87,7 +87,7 @@ const Tarifs = () => {
         { service: "Bannière Facebook", price: "3,000 FCFA" },
         { service: "Story Instagram", price: "1,500 FCFA" },
         { service: "Template newsletter", price: "5,000 FCFA" },
-        { service: "Retouche photo", price: "2,000 FCFA" },
+        { service: "Retouche photo", price: "1,000 FCFA" },
         { service: "Montage photo", price: "5,000 FCFA" },
         { service: "Détourage image", price: "1,000 FCFA" },
       ],
@@ -99,16 +99,16 @@ const Tarifs = () => {
         { service: "Kakémono", price: "15,000 FCFA" },
         { service: "Roll-up", price: "25,000 FCFA" },
         { service: "Panneau PVC", price: "Sur devis" },
-        { service: "Autocollants", price: "500 FCFA" },
+        { service: "Autocollants", price: "2000 FCFA" },
       ],
     },
     {
       name: "Tampons & Cachets",
       items: [
-        { service: "Tampon bois simple", price: "3,000 FCFA" },
-        { service: "Tampon automatique", price: "5,000 FCFA" },
-        { service: "Tampon personnalisé", price: "7,000 FCFA" },
-        { service: "Délai fabrication", price: "24-48h" },
+        { service: "Tampon bois simple", price: "5,000 FCFA" },
+        { service: "Tampon automatique", price: "8,000 FCFA" },
+        { service: "Tampon personnalisé", price: "10,000 FCFA" },
+        { service: "Délai fabrication", price: "48-72h" },
       ],
     },
     {
@@ -132,8 +132,15 @@ const Tarifs = () => {
         { service: "Scan carte identité", price: "200 FCFA" },
         { service: "CD vierge + gravure", price: "300 FCFA" },
         { service: "DVD vierge + gravure", price: "500 FCFA" },
-        { service: "Transfert Mobile Money", price: "Commission 2%" },
-        { service: "Recharge téléphonique", price: "Disponible" },
+      ],
+    },
+    {
+      name: "Services d'Enrôlement",
+      items: [
+        { service: "Enrôlement CNI", price: "1,500 FCFA" },
+        { service: "Enrôlement Passeport", price: "2,000 FCFA" },
+        { service: "Certificat médical en ligne", price: "1,500 FCFA" },
+        { service: "Réalisation numéro d'identification unique", price: "2,000 FCFA" },
       ],
     },
   ];
@@ -221,7 +228,7 @@ const Tarifs = () => {
                 <ul className="space-y-2 text-sm">
                   <li>✓ Tarifs dégressifs pour volumes importants (100+ pages)</li>
                   <li>✓ -10% sur formations pour étudiants (sur présentation carte)</li>
-                  <li>✓ Pack CV + Lettre + Impression: 6,000 FCFA au lieu de 7,000</li>
+                  <li>✓ Pack CV + Lettre + Impression: 2,000 FCFA au lieu de 3,000</li>
                   <li>✓ Forfait internet mensuel: Économisez 20%</li>
                 </ul>
               </CardContent>
@@ -241,13 +248,13 @@ const Tarifs = () => {
                     <Link to="/contact">Demander un Devis</Link>
                   </Button>
                   <a
-                    href="tel:+237"
+                    href="tel:+237693378712"
                     className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none ring-offset-background border border-input hover:bg-accent hover:text-accent-foreground h-10 py-2 px-4 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
                   >
                     Appeler Maintenant
                   </a>
                   <a
-                    href="https://wa.me/237"
+                    href="https://wa.me/237693378712"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none ring-offset-background border border-input hover:bg-accent hover:text-accent-foreground h-10 py-2 px-4 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"

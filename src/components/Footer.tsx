@@ -11,11 +11,11 @@ const Footer = () => {
           <div>
             <div className="flex items-center space-x-2 mb-4">
               <div className="w-10 h-10 rounded-lg gradient-primary flex items-center justify-center shadow-lg animated-glow">
-                <span className="text-white font-bold text-xl">CC</span>
+                <span className="text-white font-bold text-xl">MS</span>
               </div>
               <div className="flex flex-col">
                 <span className="font-heading font-bold text-lg text-primary">
-                  Cyber Connect
+                  Moyal Services
                 </span>
               </div>
             </div>
@@ -104,10 +104,10 @@ const Footer = () => {
               <li className="flex items-center space-x-3 text-sm">
                 <Mail className="w-5 h-5 text-primary flex-shrink-0" />
                 <a
-                  href="mailto:contact@cyberconnect.cm"
+                  href="mailto:moyalservices2020@gmail.com"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >
-                  contact@cyberconnect.cm
+                  moyalservices2020@gmail.com
                 </a>
               </li>
               <li className="flex items-start space-x-3 text-sm">
@@ -123,7 +123,7 @@ const Footer = () => {
 
         <div className="border-t mt-8 pt-8 text-center text-sm text-muted-foreground">
           <p>
-            © {new Date().getFullYear()} Cyber Connect.kfg Tous droits réservés.
+            © {new Date().getFullYear()} Moyal Services.kfg Tous droits réservés.
           </p>
         </div>
       </div>

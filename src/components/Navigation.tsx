@@ -41,7 +41,7 @@ const Navigation = () => {
             </div>
             <div className="flex flex-col">
               <span className="font-heading font-bold text-xl text-primary">
-                Cyber Connect
+                Moyal Services
               </span>
               <span className="text-xs text-muted-foreground">
                 Espace Numérique

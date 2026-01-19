@@ -6,6 +6,8 @@ import {
   Palette,
   GraduationCap,
   Phone,
+  IdCard,
+  Globe,
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -21,7 +23,7 @@ const services = [
     icon: Wifi,
     title: "Cyber Café & Internet",
     description: "Navigation internet haut débit, postes modernes, WiFi gratuit",
-    price: "À partir de 100 FCFA/h",
+    price: "À partir de 300 FCFA/h",
     color: "text-primary",
     bgColor: "bg-primary/10",
     image: cyberCafeImage,
@@ -30,7 +32,7 @@ const services = [
     icon: Printer,
     title: "Impression & Photocopie",
     description: "N&B 25 FCFA, Couleur 100 FCFA, Reliure, Plastification",
-    price: "Dès 25 FCFA/page",
+    price: "Dès 20 FCFA/page",
     color: "text-secondary",
     bgColor: "bg-secondary/10",
     image: impressionImage,
@@ -39,7 +41,7 @@ const services = [
     icon: FileText,
     title: "Bureautique",
     description: "Saisie documents, Mise en page, CV professionnels",
-    price: "CV: 2,000 FCFA",
+    price: "CV: 1,000 FCFA",
     color: "text-accent",
     bgColor: "bg-accent/10",
     image: bureautiqueImage,
@@ -48,7 +50,7 @@ const services = [
     icon: Palette,
     title: "Infographie & Design",
     description: "Logos, Flyers, Cartes de visite, Design sur-mesure",
-    price: "Logo: 10,000 FCFA",
+    price: "Logo: 3,000 FCFA",
     color: "text-primary",
     bgColor: "bg-primary/10",
     image: infographieImage,
@@ -69,6 +71,24 @@ const services = [
     price: "Services variés",
     color: "text-accent",
     bgColor: "bg-accent/10",
+    image: servicesDiversImage,
+  },
+  {
+    icon: IdCard,
+    title: "Services d'Enrôlement",
+    description: "CNI, Passeport, Certificat médical, Numéro identification",
+    price: "À partir de 1,500 FCFA",
+    color: "text-primary",
+    bgColor: "bg-primary/10",
+    image: servicesDiversImage,
+  },
+  {
+    icon: Globe,
+    title: "Conception Sites Web",
+    description: "Portfolio professionnel et sites web d'entreprise nouvelle génération",
+    price: "Sur devis",
+    color: "text-secondary",
+    bgColor: "bg-secondary/10",
     image: servicesDiversImage,
   },
 ];
@@ -129,10 +149,17 @@ const ServicesSection = () => {
           ))}
         </div>
 
-        <div className="text-center mt-12">
-          <Button size="lg" className="gradient-primary shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105" asChild>
-            <Link to="/services">Voir Tous les Services</Link>
-          </Button>
+        <div className="text-center mt-12 space-y-4">
+          <div className="bg-gradient-to-r from-secondary/20 to-accent/20 py-4 px-6 rounded-lg border border-secondary/30 inline-block">
+            <p className="text-sm font-semibold text-secondary">
+              🎓 Promotion sur tous les services accordés aux étudiants
+            </p>
+          </div>
+          <div>
+            <Button size="lg" className="gradient-primary shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105" asChild>
+              <Link to="/services">Voir Tous les Services</Link>
+            </Button>
+          </div>
         </div>
       </div>
     </section>

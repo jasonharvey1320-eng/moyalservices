@@ -43,6 +43,16 @@ const Contact = () => {
       return;
     }
 
+    // Envoyer l'email via mailto
+    const subject = encodeURIComponent(`Message de ${formData.name}`);
+    const body = encodeURIComponent(
+      `Nom: ${formData.name}\nEmail: ${formData.email}\nTéléphone: ${formData.phone || 'Non renseigné'}\n\nMessage:\n${formData.message}`
+    );
+    const mailtoLink = `mailto:moyalservices2020@gmail.com?subject=${subject}&body=${body}`;
+    
+    // Ouvrir le client email
+    window.location.href = mailtoLink;
+
     // Simulate form submission
     setTimeout(() => {
       setIsSubmitting(false);
@@ -101,10 +111,10 @@ const Contact = () => {
 
         <div className="container mx-auto px-4 py-16 pattern-grid relative">
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/3 to-transparent" />
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 relative z-10">
             {/* Contact Form */}
-            <div className="shiny-border rounded-xl p-6 bg-background animate-fade-in floating-particles">
-              <h2 className="font-heading font-bold text-2xl mb-6 text-gradient">
+            <div className="shiny-border rounded-xl p-4 md:p-6 bg-background animate-fade-in floating-particles">
+              <h2 className="font-heading font-bold text-xl md:text-2xl mb-4 md:mb-6 text-gradient">
                 Envoyez-nous un Message
               </h2>
               {isSubmitted ? (
@@ -165,7 +175,7 @@ const Contact = () => {
                   </div>
                   <Button
                     type="submit"
-                    className="w-full gradient-primary shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+                    className="w-full gradient-primary shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 text-sm md:text-base"
                     disabled={isSubmitting}
                   >
                     {isSubmitting ? (
@@ -176,7 +186,7 @@ const Contact = () => {
                     ) : (
                       <>
                         <Send className="w-4 h-4 mr-2" />
-                        Envoyer le Message
+                        Envoyer les SMS
                       </>
                     )}
                   </Button>
@@ -186,18 +196,18 @@ const Contact = () => {
 
             {/* Contact Info */}
             <div>
-              <h2 className="font-heading font-bold text-2xl mb-6 text-gradient">
+              <h2 className="font-heading font-bold text-xl md:text-2xl mb-4 md:mb-6 text-gradient">
                 Nos Coordonnées
               </h2>
               <div className="space-y-4">
                 <Card className="shiny-border hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 group floating-particles card-hover-effect">
-                  <CardContent className="p-6 flex items-start space-x-4">
-                    <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg animated-glow">
-                      <MapPin className="w-6 h-6 text-primary group-hover:scale-110 transition-transform" />
+                  <CardContent className="p-4 md:p-6 flex items-start space-x-3 md:space-x-4">
+                    <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg animated-glow">
+                      <MapPin className="w-5 h-5 md:w-6 md:h-6 text-primary group-hover:scale-110 transition-transform" />
                     </div>
-                    <div>
-                      <h3 className="font-semibold mb-1">Adresse</h3>
-                      <p className="text-muted-foreground">
+                    <div className="flex-1 min-w-0">
+                      <h3 className="font-semibold mb-1 text-sm md:text-base">Adresse</h3>
+                      <p className="text-muted-foreground text-sm md:text-base">
                         Douala, Cameroun
                       </p>
                     </div>
@@ -205,15 +215,15 @@ const Contact = () => {
                 </Card>
 
                 <Card className="shiny-border hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 group floating-particles card-hover-effect">
-                  <CardContent className="p-6 flex items-start space-x-4">
-                    <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg animated-glow">
-                      <Phone className="w-6 h-6 text-primary group-hover:scale-110 transition-transform" />
+                  <CardContent className="p-4 md:p-6 flex items-start space-x-3 md:space-x-4">
+                    <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg animated-glow">
+                      <Phone className="w-5 h-5 md:w-6 md:h-6 text-primary group-hover:scale-110 transition-transform" />
                     </div>
-                    <div>
-                      <h3 className="font-semibold mb-1">Téléphone</h3>
+                    <div className="flex-1 min-w-0">
+                      <h3 className="font-semibold mb-1 text-sm md:text-base">Téléphone</h3>
                       <a
-                        href="tel:+237"
-                        className="text-muted-foreground hover:text-primary"
+                        href="tel:+237693378712"
+                        className="text-muted-foreground hover:text-primary text-sm md:text-base break-words"
                       >
                         +237 693 37 87 12
                       </a>
@@ -222,33 +232,33 @@ const Contact = () => {
                 </Card>
 
                 <Card className="shiny-border hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 group floating-particles card-hover-effect">
-                  <CardContent className="p-6 flex items-start space-x-4">
-                    <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg animated-glow">
-                      <Mail className="w-6 h-6 text-primary group-hover:scale-110 transition-transform" />
+                  <CardContent className="p-4 md:p-6 flex items-start space-x-3 md:space-x-4">
+                    <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg animated-glow">
+                      <Mail className="w-5 h-5 md:w-6 md:h-6 text-primary group-hover:scale-110 transition-transform" />
                     </div>
-                    <div>
-                      <h3 className="font-semibold mb-1">Email</h3>
+                    <div className="flex-1 min-w-0">
+                      <h3 className="font-semibold mb-1 text-sm md:text-base">Email</h3>
                       <a
-                        href="mailto:contact@cyberconnect.cm"
-                        className="text-muted-foreground hover:text-primary"
+                        href="mailto:moyalservices2020@gmail.com"
+                        className="text-muted-foreground hover:text-primary text-sm md:text-base break-words"
                       >
-                        contact@cyberconnect.cm
+                        moyalservices2020@gmail.com
                       </a>
                     </div>
                   </CardContent>
                 </Card>
 
                 <Card className="shiny-border hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 group floating-particles card-hover-effect">
-                  <CardContent className="p-6 flex items-start space-x-4">
-                    <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg animated-glow">
-                      <Clock className="w-6 h-6 text-primary group-hover:scale-110 transition-transform" />
+                  <CardContent className="p-4 md:p-6 flex items-start space-x-3 md:space-x-4">
+                    <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg animated-glow">
+                      <Clock className="w-5 h-5 md:w-6 md:h-6 text-primary group-hover:scale-110 transition-transform" />
                     </div>
-                    <div>
-                      <h3 className="font-semibold mb-1">Horaires</h3>
-                      <p className="text-muted-foreground">
-                        Lun - Dim: 7h00 - 22h00
+                    <div className="flex-1 min-w-0">
+                      <h3 className="font-semibold mb-1 text-sm md:text-base">Horaires</h3>
+                      <p className="text-muted-foreground text-sm md:text-base">
+                        Lun - Dim: 8h00 - 22h00
                       </p>
-                      <p className="text-muted-foreground text-sm">
+                      <p className="text-muted-foreground text-xs md:text-sm">
                         Jours fériés: 9h00 - 20h00
                       </p>
                     </div>

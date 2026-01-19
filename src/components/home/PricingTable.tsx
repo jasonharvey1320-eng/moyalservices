@@ -6,33 +6,33 @@ const pricingData = [
   {
     category: "Internet",
     items: [
-      { service: "1 heure", price: "100 FCFA" },
-      { service: "Journée complète", price: "500 FCFA" },
-      { service: "Forfait semaine", price: "3,000 FCFA" },
+      { service: "1 heure", price: "300 FCFA" },
+      { service: "Journée complète", price: "3000 FCFA" },
+      { service: "Forfait semaine", price: "10,000 FCFA" },
     ],
   },
   {
     category: "Impression",
     items: [
       { service: "N&B A4", price: "25 FCFA" },
-      { service: "Couleur A4", price: "100 FCFA" },
-      { service: "Photocopie", price: "25 FCFA" },
+      { service: "Couleur A4", price: "50 FCFA" },
+      { service: "Photocopie", price: "20 FCFA" },
     ],
   },
   {
     category: "Bureautique",
     items: [
-      { service: "CV professionnel", price: "2,000 FCFA" },
-      { service: "Saisie/page", price: "200 FCFA" },
+      { service: "CV professionnel", price: "1,000 FCFA" },
+      { service: "Saisie/page", price: "300 FCFA" },
       { service: "Mise en page", price: "1,000 FCFA" },
     ],
   },
   {
     category: "Infographie",
     items: [
-      { service: "Logo simple", price: "10,000 FCFA" },
-      { service: "Flyer A5", price: "5,000 FCFA" },
-      { service: "Carte visite (500)", price: "15,000 FCFA" },
+      { service: "Logo simple", price: "3,000 FCFA" },
+      { service: "Flyer A5", price: "4,000 FCFA" },
+      { service: "Carte visite (500)", price: "5,000 FCFA" },
     ],
   },
 ];
