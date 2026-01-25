@@ -95,8 +95,8 @@ const Footer = () => {
               <li className="flex items-center space-x-3 text-sm">
                 <Phone className="w-5 h-5 text-primary flex-shrink-0" />
                 <a
-                  href="tel:+237"
-                  className="text-muted-foreground hover:text-primary transition-colors"
+                  href="tel:+237693378712"
+                  className="gradient-white-orange inline-block text-sm font-medium text-foreground"
                 >
                   +237 693 37 87 12
                 </a>

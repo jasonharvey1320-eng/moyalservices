@@ -28,7 +28,7 @@ const CTASection = () => {
               </p>
               <a
                 href="tel:+237693378712"
-                className="text-white hover:text-blue-200 transition-colors font-semibold text-lg"
+                className="gradient-white-orange inline-block font-semibold text-lg text-foreground"
               >
                 +237 693 37 87 12
               </a>

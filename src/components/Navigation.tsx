@@ -50,14 +50,14 @@ const Navigation = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-4">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`font-medium transition-colors hover:text-primary ${
+                className={`gradient-white-orange font-medium transition-all duration-300 ${
                   location.pathname === link.path
-                    ? "text-primary"
+                    ? "text-orange-600 font-semibold"
                     : "text-foreground"
                 }`}
               >
@@ -69,8 +69,8 @@ const Navigation = () => {
           {/* Contact Info & CTA */}
           <div className="hidden lg:flex items-center space-x-4">
             <a
-              href="tel:+237"
-              className="flex items-center space-x-2 text-sm text-muted-foreground hover:text-primary transition-colors"
+              href="tel:+237693378712"
+              className="gradient-white-orange flex items-center space-x-2 text-sm font-medium text-foreground"
             >
               <Phone className="w-4 h-4" />
               <span>+237 693 37 87 12</span>
@@ -96,21 +96,29 @@ const Navigation = () => {
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div className="md:hidden py-4 animate-fade-in">
-            <div className="flex flex-col space-y-4">
+            <div className="flex flex-col space-y-3">
               {navLinks.map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className={`font-medium py-2 transition-colors hover:text-primary ${
+                  className={`gradient-white-orange font-medium transition-all duration-300 ${
                     location.pathname === link.path
-                      ? "text-primary"
+                      ? "text-orange-600 font-semibold"
                       : "text-foreground"
                   }`}
                 >
                   {link.name}
                 </Link>
               ))}
+              <a
+                href="tel:+237693378712"
+                className="gradient-white-orange flex items-center justify-center space-x-2 text-sm font-medium text-foreground"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                <Phone className="w-4 h-4" />
+                <span>+237 693 37 87 12</span>
+              </a>
               <Button className="gradient-primary w-full" asChild>
                 <Link to="/contact" onClick={() => setIsMobileMenuOpen(false)}>Devis Gratuit</Link>
               </Button>

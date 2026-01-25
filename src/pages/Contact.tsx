@@ -223,7 +223,7 @@ const Contact = () => {
                       <h3 className="font-semibold mb-1 text-sm md:text-base">Téléphone</h3>
                       <a
                         href="tel:+237693378712"
-                        className="text-muted-foreground hover:text-primary text-sm md:text-base break-words"
+                        className="gradient-white-orange inline-block text-sm md:text-base font-medium text-foreground break-words"
                       >
                         +237 693 37 87 12
                       </a>
