@@ -35,15 +35,15 @@ const Navigation = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 group">
-            <div className="w-10 h-10 rounded-lg gradient-primary flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 animated-glow">
-              <span className="text-white font-bold text-xl">CC</span>
+          <Link to="/" className="flex items-center space-x-3 group">
+            <div className="logo-container w-12 h-12 flex items-center justify-center">
+              <span className="text-orange-600 font-bold text-xl relative z-10">CC</span>
             </div>
-            <div className="flex flex-col">
-              <span className="font-heading font-bold text-xl text-primary">
+            <div className="flex flex-col space-y-1">
+              <span className="brand-name font-heading font-bold text-xl text-orange-700">
                 Moyal Services
               </span>
-              <span className="text-xs text-muted-foreground">
+              <span className="brand-subtitle text-xs text-orange-600 font-medium">
                 Espace Numérique
               </span>
             </div>

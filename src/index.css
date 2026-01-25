@@ -631,4 +631,262 @@ All colors MUST be HSL.
       font-size: 0.875rem;
     }
   }
+
+  /* Style élégant pour le logo avec background dégradé et décorations */
+  .logo-container {
+    position: relative;
+    background: linear-gradient(135deg, 
+      hsl(0 0% 100%) 0%, 
+      hsl(30 100% 95%) 25%,
+      hsl(25 100% 90%) 50%,
+      hsl(20 100% 88%) 75%,
+      hsl(15 100% 85%) 100%);
+    background-image: 
+      linear-gradient(135deg, 
+        hsl(0 0% 100%) 0%, 
+        hsl(30 100% 95%) 25%,
+        hsl(25 100% 90%) 50%,
+        hsl(20 100% 88%) 75%,
+        hsl(15 100% 85%) 100%),
+      radial-gradient(circle at 20% 30%, rgba(255, 200, 0, 0.15) 2px, transparent 2px),
+      radial-gradient(circle at 80% 70%, rgba(255, 165, 0, 0.12) 1.5px, transparent 1.5px),
+      radial-gradient(circle at 50% 50%, rgba(255, 180, 0, 0.1) 1px, transparent 1px);
+    background-size: 200% 200%, 150% 150%, 100% 100%, 80% 80%;
+    background-position: 0% 0%, 100% 100%, 50% 50%, 20% 80%;
+    animation: gradient-shift 5s ease infinite, particle-float 10s ease-in-out infinite;
+    padding: 0.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 
+      0 4px 20px rgba(255, 165, 0, 0.25),
+      0 0 0 2px rgba(255, 165, 0, 0.15),
+      inset 0 2px 0 rgba(255, 255, 255, 0.9),
+      inset 0 -2px 0 rgba(255, 200, 0, 0.2),
+      0 0 40px rgba(255, 165, 0, 0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: visible;
+  }
+
+  /* Particules décoratives autour du logo */
+  .logo-container::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.3) 0%,
+      transparent 70%
+    );
+    animation: rotate-shine 8s linear infinite;
+    z-index: 1;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+
+  .logo-container::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 0.75rem;
+    padding: 2px;
+    background: linear-gradient(135deg, 
+      rgba(255, 165, 0, 0.4),
+      rgba(255, 200, 0, 0.3),
+      rgba(255, 140, 0, 0.4),
+      rgba(255, 200, 0, 0.3));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, 
+                  linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0.6;
+    z-index: 0;
+    animation: border-pulse 3s ease-in-out infinite;
+  }
+
+  .logo-container:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 
+      0 8px 30px rgba(255, 165, 0, 0.35),
+      0 0 0 3px rgba(255, 165, 0, 0.25),
+      inset 0 2px 0 rgba(255, 255, 255, 1),
+      inset 0 -2px 0 rgba(255, 200, 0, 0.3),
+      0 0 60px rgba(255, 165, 0, 0.2);
+  }
+
+  .logo-container > * {
+    position: relative;
+    z-index: 2;
+  }
+
+  @keyframes rotate-shine {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes border-pulse {
+    0%, 100% {
+      opacity: 0.6;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes particle-float {
+    0%, 100% {
+      background-position: 0% 0%, 100% 100%, 50% 50%;
+    }
+    33% {
+      background-position: 20% 30%, 80% 70%, 60% 40%;
+    }
+    66% {
+      background-position: 40% 60%, 60% 40%, 30% 70%;
+    }
+  }
+
+  /* Style pour le nom "Moyal Services" avec background dégradé */
+  .brand-name {
+    position: relative;
+    background: linear-gradient(135deg, 
+      hsl(0 0% 100%) 0%, 
+      hsl(30 100% 96%) 20%,
+      hsl(25 100% 92%) 40%,
+      hsl(20 100% 90%) 60%,
+      hsl(15 100% 88%) 80%,
+      hsl(10 100% 86%) 100%);
+    background-size: 200% 200%;
+    background-image: 
+      linear-gradient(135deg, 
+        hsl(0 0% 100%) 0%, 
+        hsl(30 100% 96%) 20%,
+        hsl(25 100% 92%) 40%,
+        hsl(20 100% 90%) 60%,
+        hsl(15 100% 88%) 80%,
+        hsl(10 100% 86%) 100%),
+      radial-gradient(circle at 10% 20%, rgba(255, 200, 0, 0.1) 1px, transparent 1px),
+      radial-gradient(circle at 90% 80%, rgba(255, 165, 0, 0.08) 1px, transparent 1px);
+    background-size: 200% 200%, 50px 50px, 40px 40px;
+    animation: gradient-shift 6s ease infinite, particle-float 12s ease-in-out infinite;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 
+      0 3px 15px rgba(255, 165, 0, 0.2),
+      0 0 0 1px rgba(255, 165, 0, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.8),
+      inset 0 -1px 0 rgba(255, 200, 0, 0.15);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+    display: inline-block;
+  }
+
+  .brand-name::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.5),
+      transparent
+    );
+    transition: left 0.6s;
+    z-index: 1;
+  }
+
+  .brand-name:hover::before {
+    left: 100%;
+  }
+
+  .brand-name::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 0.5rem;
+    padding: 1px;
+    background: linear-gradient(135deg, 
+      rgba(255, 165, 0, 0.3),
+      rgba(255, 200, 0, 0.25),
+      rgba(255, 140, 0, 0.3));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, 
+                  linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 0;
+  }
+
+  .brand-name:hover::after {
+    opacity: 1;
+  }
+
+  .brand-name:hover {
+    transform: translateY(-2px);
+    box-shadow: 
+      0 6px 25px rgba(255, 165, 0, 0.3),
+      0 0 0 2px rgba(255, 165, 0, 0.2),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9),
+      inset 0 -1px 0 rgba(255, 200, 0, 0.2),
+      0 0 50px rgba(255, 165, 0, 0.15);
+  }
+
+  .brand-name > * {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Style pour le sous-titre "Espace Numérique" */
+  .brand-subtitle {
+    position: relative;
+    background: linear-gradient(135deg, 
+      hsl(0 0% 98%) 0%, 
+      hsl(30 100% 94%) 50%,
+      hsl(0 0% 98%) 100%);
+    background-size: 200% 200%;
+    animation: gradient-shift 7s ease infinite;
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.375rem;
+    box-shadow: 
+      0 2px 10px rgba(255, 165, 0, 0.15),
+      0 0 0 1px rgba(255, 165, 0, 0.08),
+      inset 0 1px 0 rgba(255, 255, 255, 0.7);
+    transition: all 0.3s ease;
+    display: inline-block;
+  }
+
+  .brand-subtitle:hover {
+    transform: translateY(-1px);
+    box-shadow: 
+      0 4px 15px rgba(255, 165, 0, 0.2),
+      0 0 0 1px rgba(255, 165, 0, 0.12),
+      inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  }
+
+  /* Version responsive pour les petits écrans */
+  @media (max-width: 768px) {
+    .logo-container {
+      padding: 0.4rem;
+      border-radius: 0.5rem;
+    }
+
+    .brand-name {
+      padding: 0.4rem 0.8rem;
+      font-size: 0.875rem;
+    }
+
+    .brand-subtitle {
+      padding: 0.2rem 0.6rem;
+      font-size: 0.7rem;
+    }
+  }
 }

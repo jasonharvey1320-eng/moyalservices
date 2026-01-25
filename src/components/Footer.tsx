@@ -9,12 +9,12 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* About */}
           <div>
-            <div className="flex items-center space-x-2 mb-4">
-              <div className="w-10 h-10 rounded-lg gradient-primary flex items-center justify-center shadow-lg animated-glow">
-                <span className="text-white font-bold text-xl">MS</span>
+            <div className="flex items-center space-x-3 mb-4">
+              <div className="logo-container w-12 h-12 flex items-center justify-center">
+                <span className="text-orange-600 font-bold text-xl relative z-10">MS</span>
               </div>
               <div className="flex flex-col">
-                <span className="font-heading font-bold text-lg text-primary">
+                <span className="brand-name font-heading font-bold text-lg text-orange-700">
                   Moyal Services
                 </span>
               </div>
@@ -121,9 +121,13 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p>
-            © {new Date().getFullYear()} Moyal Services.kfg Tous droits réservés.
+        <div className="border-t mt-8 pt-8 text-center">
+          <p className="text-sm text-muted-foreground">
+            © {new Date().getFullYear()}{' '}
+            <span className="brand-name text-xs text-orange-700 font-semibold px-2 py-1">
+              Moyal Services.kfg
+            </span>{' '}
+            Tous droits réservés.
           </p>
         </div>
       </div>
